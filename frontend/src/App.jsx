@@ -1,9 +1,9 @@
-import Header from "./components/Header";
-import socket from "./socket";
-import HighestBidCard from "./components/HighestBidCard";
+import Header from "./components/header.jsx";
+import socket from "./socket.js";
+import HighestBidCard from "./components/highestBidCard.jsx";
 import { useEffect, useState } from "react";
-import BidForm from "./components/BidForm";
-import BidHistory from "./components/BidHistory";
+import BidForm from "./components/bidForm.jsx";
+import BidHistory from "./components/bidHistory.jsx";
 import "./App.css";
 
 function App() {
